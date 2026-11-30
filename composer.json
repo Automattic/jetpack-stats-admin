@@ -9,8 +9,8 @@
 		"automattic/jetpack-connection": "^9.19.1-alpha",
 		"automattic/jetpack-constants": "^4.0.1",
 		"automattic/jetpack-feature-flags": "^0.2.1",
-		"automattic/jetpack-plans": "^0.16.1",
-		"automattic/jetpack-stats": "^0.26.0",
+		"automattic/jetpack-plans": "^0.16.2-alpha",
+		"automattic/jetpack-stats": "^0.26.1-alpha",
 		"automattic/jetpack-status": "^7.1.2",
 		"automattic/jetpack-jitm": "^5.1.12-alpha"
 	},
@@ -57,11 +57,6 @@
 		"textdomain": "jetpack-stats-admin",
 		"version-constants": {
 			"::VERSION": "src/class-main.php"
-		}
-	},
-	"config": {
-		"allow-plugins": {
-			"roots/wordpress-core-installer": true
 		}
 	}
 }
